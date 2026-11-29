@@ -1,0 +1,300 @@
+{
+ "name": "Upright Piano KW",
+ "license": "CC0 1.0 (FreePats, Kawai upright, recorded 2017)",
+ "velocitySplit": 80,
+ "release": 0.6,
+ "layers": {
+  "low": [
+   {
+    "lo": 32,
+    "hi": 34,
+    "center": 33,
+    "file": "A1vL.mp4"
+   },
+   {
+    "lo": 35,
+    "hi": 37,
+    "center": 36,
+    "file": "C2vL.mp4"
+   },
+   {
+    "lo": 38,
+    "hi": 40,
+    "center": 39,
+    "file": "Ds2vL.mp4"
+   },
+   {
+    "lo": 41,
+    "hi": 43,
+    "center": 42,
+    "file": "Fs2vL.mp4"
+   },
+   {
+    "lo": 44,
+    "hi": 46,
+    "center": 45,
+    "file": "A2vL.mp4"
+   },
+   {
+    "lo": 47,
+    "hi": 49,
+    "center": 48,
+    "file": "C3vL.mp4"
+   },
+   {
+    "lo": 50,
+    "hi": 52,
+    "center": 51,
+    "file": "Ds3vL.mp4"
+   },
+   {
+    "lo": 53,
+    "hi": 55,
+    "center": 54,
+    "file": "Fs3vL.mp4"
+   },
+   {
+    "lo": 56,
+    "hi": 58,
+    "center": 57,
+    "file": "A3vL.mp4"
+   },
+   {
+    "lo": 59,
+    "hi": 61,
+    "center": 60,
+    "file": "C4vL.mp4"
+   },
+   {
+    "lo": 62,
+    "hi": 64,
+    "center": 63,
+    "file": "Ds4vL.mp4"
+   },
+   {
+    "lo": 65,
+    "hi": 67,
+    "center": 66,
+    "file": "Fs4vL.mp4"
+   },
+   {
+    "lo": 68,
+    "hi": 70,
+    "center": 69,
+    "file": "A4vL.mp4"
+   },
+   {
+    "lo": 71,
+    "hi": 73,
+    "center": 72,
+    "file": "C5vL.mp4"
+   },
+   {
+    "lo": 74,
+    "hi": 76,
+    "center": 75,
+    "file": "Ds5vL.mp4"
+   },
+   {
+    "lo": 77,
+    "hi": 79,
+    "center": 78,
+    "file": "Fs5vL.mp4"
+   },
+   {
+    "lo": 80,
+    "hi": 82,
+    "center": 81,
+    "file": "A5vL.mp4"
+   },
+   {
+    "lo": 83,
+    "hi": 85,
+    "center": 84,
+    "file": "C6vL.mp4"
+   },
+   {
+    "lo": 86,
+    "hi": 88,
+    "center": 87,
+    "file": "Ds6vL.mp4"
+   },
+   {
+    "lo": 89,
+    "hi": 91,
+    "center": 90,
+    "file": "Fs6vL.mp4"
+   },
+   {
+    "lo": 92,
+    "hi": 94,
+    "center": 93,
+    "file": "A6vL.mp4"
+   },
+   {
+    "lo": 95,
+    "hi": 97,
+    "center": 96,
+    "file": "C7vL.mp4"
+   }
+  ],
+  "high": [
+   {
+    "lo": 32,
+    "hi": 33,
+    "center": 33,
+    "file": "A1vH.mp4"
+   },
+   {
+    "lo": 34,
+    "hi": 35,
+    "center": 35,
+    "file": "B1vH.mp4"
+   },
+   {
+    "lo": 36,
+    "hi": 37,
+    "center": 36,
+    "file": "C2vH.mp4"
+   },
+   {
+    "lo": 38,
+    "hi": 40,
+    "center": 39,
+    "file": "Ds2vH.mp4"
+   },
+   {
+    "lo": 41,
+    "hi": 45,
+    "center": 42,
+    "file": "Fs2vH.mp4"
+   },
+   {
+    "lo": 46,
+    "hi": 47,
+    "center": 47,
+    "file": "B2vH.mp4"
+   },
+   {
+    "lo": 48,
+    "hi": 49,
+    "center": 48,
+    "file": "C3vH.mp4"
+   },
+   {
+    "lo": 50,
+    "hi": 52,
+    "center": 51,
+    "file": "Ds3vH.mp4"
+   },
+   {
+    "lo": 53,
+    "hi": 55,
+    "center": 54,
+    "file": "Fs3vH.mp4"
+   },
+   {
+    "lo": 56,
+    "hi": 57,
+    "center": 57,
+    "file": "A3vH.mp4"
+   },
+   {
+    "lo": 58,
+    "hi": 61,
+    "center": 59,
+    "file": "B3vH.mp4"
+   },
+   {
+    "lo": 62,
+    "hi": 64,
+    "center": 63,
+    "file": "Ds4vH.mp4"
+   },
+   {
+    "lo": 65,
+    "hi": 67,
+    "center": 66,
+    "file": "Fs4vH.mp4"
+   },
+   {
+    "lo": 68,
+    "hi": 69,
+    "center": 69,
+    "file": "A4vH.mp4"
+   },
+   {
+    "lo": 70,
+    "hi": 71,
+    "center": 71,
+    "file": "B4vH.mp4"
+   },
+   {
+    "lo": 72,
+    "hi": 73,
+    "center": 72,
+    "file": "C5vH.mp4"
+   },
+   {
+    "lo": 74,
+    "hi": 76,
+    "center": 75,
+    "file": "Ds5vH.mp4"
+   },
+   {
+    "lo": 77,
+    "hi": 79,
+    "center": 78,
+    "file": "Fs5vH.mp4"
+   },
+   {
+    "lo": 80,
+    "hi": 81,
+    "center": 81,
+    "file": "A5vH.mp4"
+   },
+   {
+    "lo": 82,
+    "hi": 83,
+    "center": 83,
+    "file": "B5vH.mp4"
+   },
+   {
+    "lo": 84,
+    "hi": 85,
+    "center": 84,
+    "file": "C6vH.mp4"
+   },
+   {
+    "lo": 86,
+    "hi": 88,
+    "center": 87,
+    "file": "Ds6vH.mp4"
+   },
+   {
+    "lo": 89,
+    "hi": 91,
+    "center": 90,
+    "file": "Fs6vH.mp4"
+   },
+   {
+    "lo": 92,
+    "hi": 93,
+    "center": 93,
+    "file": "A6vH.mp4"
+   },
+   {
+    "lo": 94,
+    "hi": 95,
+    "center": 95,
+    "file": "B6vH.mp4"
+   },
+   {
+    "lo": 96,
+    "hi": 97,
+    "center": 96,
+    "file": "C7vH.mp4"
+   }
+  ]
+ }
+}
