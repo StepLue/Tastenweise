@@ -1,0 +1,28 @@
+Tastenweise 0.1 – Klavier lernen am echten Instrument
+=====================================================
+
+Installation (wie bei Zugweise und Saxoton)
+- Den kompletten Inhalt dieses Ordners in ein GitHub-Repository hochladen
+  (index.html muss im obersten Ordner liegen).
+- In den Repository-Einstellungen GitHub Pages einschalten (Branch main, Ordner / root).
+- Auf dem iPad die Seite in Safari öffnen, Teilen → „Zum Home-Bildschirm“.
+  Danach läuft die App auch offline.
+
+Updates
+- Neue Dateien einfach über die alten hochladen.
+- In sw.js steht VERSION – wird sie erhöht, holt sich das iPad beim nächsten Öffnen alles neu.
+
+Bedienung mit Fußpedal
+- Bluetooth-Blätterpedal in den iPad-Einstellungen koppeln.
+- Rechts (Pfeil rechts / Bild runter / Leertaste): auflösen, danach „Richtig“.
+- Links (Pfeil links / Bild hoch): „Daneben“ – die Note kommt später noch einmal.
+
+Inhalt Version 0.1
+- Lernweg „Noten lesen“: Violin-, Bassschlüssel oder großes System, drei Stufen,
+  sieben Tonarten mit Vorzeichnung, automatisches Auflösen, Fingersatz in der C-Lage,
+  Selbstbewertung mit Wiederholung, Ergebnis wird gespeichert.
+
+Lizenzen
+- Klavierklang: „Upright Piano KW“ von FreePats, CC0 (gemeinfrei), siehe piano/LIZENZ.txt.
+- Notenschlüssel und Vorzeichen: Umrisse aus der Schrift GNU FreeSerif
+  (GPLv3 mit Font-Exception).
