@@ -1,6 +1,6 @@
 // Service Worker: macht Tastenweise offline nutzbar.
 // Bei jeder neuen Version VERSION erhöhen, dann holt sich das iPad alles neu.
-const VERSION = 'tastenweise-0.2';
+const VERSION = 'tastenweise-0.4';
 const FILES = [
  "./",
  "index.html",
@@ -8,11 +8,15 @@ const FILES = [
  "css/app.css",
  "js/app.js",
  "js/audio.js",
+ "js/finger.js",
  "js/glyphs.js",
  "js/keyboard.js",
  "js/klang.js",
  "js/music.js",
  "js/notation.js",
+ "js/pieces.js",
+ "js/player.js",
+ "js/score.js",
  "icons/apple-touch-icon.png",
  "icons/icon-192.png",
  "icons/icon-512.png",

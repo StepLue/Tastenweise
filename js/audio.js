@@ -61,3 +61,25 @@ export function playNote(m, { when = 0, dur = 2, layer = 'low', volume = 1 } = {
 export function playMany(list, layer) {
   list.forEach((n) => playNote(n.midi, { when: n.at || 0, dur: n.dur || 2, layer }));
 }
+
+/** Aktuelle Zeit der Audio-Uhr (Sekunden) */
+export function audioNow() { return ctx ? ctx.currentTime : 0; }
+
+/** Ton zu einer festen Zeit der Audio-Uhr */
+export function playNoteAt(m, at, dur, layer = 'low', volume = 1) {
+  if (!audioReady()) return;
+  playNote(m, { when: Math.max(0, at - ctx.currentTime - 0.01), dur, layer, volume });
+}
+
+/** Metronom-Klick (kurzer Holzton) */
+export function clickAt(at, accent = false) {
+  if (!ctx) return;
+  const o = ctx.createOscillator(), g = ctx.createGain();
+  o.type = 'triangle';
+  o.frequency.value = accent ? 1760 : 1320;
+  g.gain.setValueAtTime(0.0001, at);
+  g.gain.exponentialRampToValueAtTime(accent ? 0.5 : 0.32, at + 0.002);
+  g.gain.exponentialRampToValueAtTime(0.0001, at + 0.06);
+  o.connect(g).connect(master);
+  o.start(at); o.stop(at + 0.08);
+}
