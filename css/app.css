@@ -106,3 +106,17 @@ button.tile:active { transform: scale(.99); }
   .prompt, .solution { flex-wrap: wrap; }
   .sol-buttons { justify-content: flex-start; }
 }
+
+/* Zusammenklänge (0.2) */
+.seg.disabled { opacity: .5; }
+.setup .seg + .seg { margin-left: 8px; }
+.chips { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 4px; }
+.listen { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 6px; }
+.pill { display: inline-flex; align-items: center; gap: 6px; min-height: 44px; padding: 0 13px; border-radius: 999px; border: 1px solid #D6D0C2; background: var(--card); font-weight: 600; font-size: 14px; }
+.pill:active { transform: scale(.97); }
+.staff-card { position: relative; }
+.tip { position: absolute; right: 14px; bottom: 14px; max-width: 320px; background: var(--soft); border-radius: 14px; padding: 10px 14px; font-size: 14px; line-height: 1.4; }
+.tip b { display: block; font-size: 12px; color: var(--muted); margin-bottom: 2px; }
+.sol-name.long { font-size: 40px; min-width: 0; max-width: 220px; }
+.solution { align-items: center; }
+@media (max-width: 1000px) { .solution { flex-wrap: wrap; } }

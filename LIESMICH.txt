@@ -1,4 +1,4 @@
-Tastenweise 0.1 – Klavier lernen am echten Instrument
+Tastenweise 0.2 – Klavier lernen am echten Instrument
 =====================================================
 
 Installation (wie bei Zugweise und Saxoton)
@@ -16,6 +16,11 @@ Bedienung mit Fußpedal
 - Bluetooth-Blätterpedal in den iPad-Einstellungen koppeln.
 - Rechts (Pfeil rechts / Bild runter / Leertaste): auflösen, danach „Richtig“.
 - Links (Pfeil links / Bild hoch): „Daneben“ – die Note kommt später noch einmal.
+
+Neu in Version 0.2
+- Lernweg „Zusammenklänge“ in vier Stufen: Intervalle, Dreiklänge, Umkehrungen,
+  beide Hände (links Grundton, rechts Dreiklang). Umfang „Grundlagen“ oder „Alles“,
+  Erkennungs-Tipps, Fingersätze, Anhören zusammen/gebrochen/je Hand.
 
 Inhalt Version 0.1
 - Lernweg „Noten lesen“: Violin-, Bassschlüssel oder großes System, drei Stufen,

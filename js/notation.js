@@ -32,10 +32,9 @@ function wholeNote(x, y, fill) {
     `<ellipse rx="${0.3 * S}" ry="${0.5 * S}" fill="${CARD}" transform="rotate(-38)"/></g>`;
 }
 
-function ledgers(d, clef, x, yOf) {
+function ledgers(d, clef, x, yOf, w = 1.3 * S) {
   const b = BOTTOM[clef];
   let s = '';
-  const w = 1.3 * S;
   const line = (dd) => `<line x1="${x - w}" x2="${x + w}" y1="${yOf(dd)}" y2="${yOf(dd)}" stroke="${INK}" stroke-width="1.6"/>`;
   for (let l = b - 2; l >= d; l -= 2) s += line(l);
   for (let l = b + 10; l <= d; l += 2) s += line(l);
@@ -88,15 +87,40 @@ export function renderStaff(opts) {
 
   const sigWidth = Math.abs(key.acc) * 1.15 * S;
   const noteX = Math.max(left + 14 * S, left + 8 * S + sigWidth + 5 * S);
-  notes.forEach((nt) => {
-    const yOf = yFor(nt.clef);
-    const d = dia(nt.n), ny = yOf(d);
-    const color = nt.color || INK;
-    out += ledgers(d, nt.clef, noteX, yOf);
-    out += wholeNote(noteX, ny, color);
-    if (nt.finger) out += `<text x="${noteX - 2.2 * S}" y="${ny + 0.45 * S}" text-anchor="end" font-size="${1.3 * S}" font-weight="700" fill="${INK}">${nt.finger}</text>`;
-    if (nt.label) {
-      out += `<text x="${noteX + 2.4 * S}" y="${ny + 0.5 * S}" font-size="${1.5 * S}" font-weight="700" fill="${color}">${nt.label}</text>`;
+  // Noten je System gruppieren; bei Sekunden die obere Note nach rechts versetzen
+  const groups = {};
+  notes.forEach((nt) => { (groups[nt.clef] = groups[nt.clef] || []).push(nt); });
+  const fingerSize = notes.length > 1 ? 1.05 * S : 1.3 * S;
+  Object.entries(groups).forEach(([clef, list]) => {
+    const yOf = yFor(clef);
+    const sorted = [...list].sort((a, b) => dia(a.n) - dia(b.n));
+    let prevDia = -99, prevShift = false;
+    const placed = sorted.map((nt) => {
+      const dd = dia(nt.n);
+      const shift = dd - prevDia === 1 && !prevShift;
+      prevDia = dd; prevShift = shift;
+      return { nt, dd, x: noteX + (shift ? 1.7 * S : 0) };
+    });
+    const minD = placed[0].dd, maxD = placed[placed.length - 1].dd;
+    const anyShift = placed.some((p) => p.x !== noteX);
+    const lw = anyShift ? 2.15 * S : 1.3 * S, lx = noteX + (anyShift ? 0.85 * S : 0);
+    out += ledgers(minD, clef, lx, yOf, lw);
+    if (maxD !== minD) out += ledgers(maxD, clef, lx, yOf, lw);
+    let lastFy = 1e9;
+    placed.slice().reverse().forEach((p) => {
+      out += wholeNote(p.x, yOf(p.dd), p.nt.color || INK);
+    });
+    placed.forEach((p) => {
+      if (!p.nt.finger) return;
+      let fy = yOf(p.dd) + 0.4 * S;
+      if (lastFy - fy < fingerSize * 0.95) fy = lastFy - fingerSize * 0.95;
+      lastFy = fy;
+      out += `<text x="${noteX - 1.9 * S}" y="${fy}" text-anchor="end" font-size="${fingerSize}" font-weight="700" fill="${INK}">${p.nt.finger}</text>`;
+    });
+    const lbl = list.find((nt) => nt.label);
+    if (lbl) {
+      const midY = (yOf(minD) + yOf(maxD)) / 2;
+      out += `<text x="${noteX + (anyShift ? 4.2 : 2.4) * S}" y="${midY + 0.5 * S}" font-size="${1.5 * S}" font-weight="700" fill="${lbl.color || INK}">${lbl.label}</text>`;
     }
   });
   return `<svg viewBox="0 0 ${W} ${H}" preserveAspectRatio="xMidYMid meet" role="img" aria-label="${opts.aria || 'Notensystem'}">${out}</svg>`;
